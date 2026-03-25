@@ -1,0 +1,28 @@
+import java.util.Scanner;
+
+public class Q2 
+{
+	public static void main(String[] args)
+	{
+		Scanner sc = new Scanner(System.in);
+		
+		System.out.println("Enter two numbers of type double : ");
+		
+		if(sc.hasNextDouble())
+		{
+			if(sc.hasNextInt())
+			{
+				System.out.println("Invalid type");
+			}
+			else
+			{
+				double a = sc.nextDouble();
+				double b = sc.nextDouble();
+			}
+		}
+		
+		System.out.println("a : "+a+"    b: "+b);;
+		
+	}
+
+}
